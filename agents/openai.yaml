@@ -1,0 +1,5 @@
+interface:
+  display_name: "Qwen3-TTS (local)"
+  short_description: "Clone a voice or use 9 built-in voices in 10 languages locally with Qwen3-TTS, Intel GPU supported"
+policy:
+  allow_implicit_invocation: true

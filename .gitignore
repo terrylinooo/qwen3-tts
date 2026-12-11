@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-xpu/
+xpu-constraints.txt
+qwen3-tts-output/
+*.wav
+*.mp3
+*.ogg
